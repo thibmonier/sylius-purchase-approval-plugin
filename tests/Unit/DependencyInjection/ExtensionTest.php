@@ -43,7 +43,9 @@ final class ExtensionTest extends TestCase
     {
         $container = $this->container([]);
 
-        $workflows = $container->getExtensionConfig('framework')[0]['workflows'] ?? null;
+        $frameworkConfig = $container->getExtensionConfig('framework')[0] ?? null;
+        self::assertIsArray($frameworkConfig);
+        $workflows = $frameworkConfig['workflows'] ?? null;
         self::assertIsArray($workflows);
         $workflow = $workflows['tmonier_order_approval'] ?? null;
         self::assertIsArray($workflow);
