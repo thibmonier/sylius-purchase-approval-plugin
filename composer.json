@@ -39,7 +39,7 @@
         "symfony/web-profiler-bundle": "^6.4 || ^7.4 || ^8.0",
         "symfony/webpack-encore-bundle": "^2.2",
         "tmonier/sylius-admin-order-creation-plugin": "^1.0",
-        "tmonier/sylius-platform-health-plugin": "^0.5",
+        "tmonier/sylius-platform-health-plugin": "^0.7",
         "tmonier/sylius-webhook-outbox-plugin": "^1.0"
     },
     "suggest": {
