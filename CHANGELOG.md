@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-11
+
+- Fixed: the extension accepts the configuration typed as `mixed` (PHPStan 2.4 with `symfony/config` 8.2). Same
+  result.
+- Development only: the platform health plugin `^0.7` in `require-dev` (it stays only suggested); the CI runs
+  Symfony 7.4 instead of 6.4.
+
 ## [1.5.0] - 2026-11-28
 
 - Health probes for the [platform health plugin](https://github.com/thibmonier/sylius-platform-health-plugin):
